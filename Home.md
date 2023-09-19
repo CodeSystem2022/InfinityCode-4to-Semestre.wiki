@@ -1,10 +1,3 @@
-## InfinityCode
-
-Bienvenidos a nuestro espacio de trabajo
-
-![InfinityCode](https://user-images.githubusercontent.com/103858769/267825593-445c956a-dbdf-4010-b801-0d7c42d90d97.jpg)
-
-
 ## Programa
 
 ![Screen Shot 2023-09-18 at 22 42 09](https://github.com/CodeSystem2022/InfinityCode-4to-Semestre/assets/103860123/b545e8fb-c8e1-4f2e-b2f6-ec5fcfcc4353)
@@ -20,6 +13,11 @@ La programación está en el corazón de la informática. Es la parte de impleme
 Puedes acceder a más información en: 
 [La universidad](https://www.frsr.utn.edu.ar/)
 
+## InfinityCode
+
+Bienvenidos a nuestro espacio de trabajo
+
+![InfinityCode](https://user-images.githubusercontent.com/103858769/267825593-445c956a-dbdf-4010-b801-0d7c42d90d97.jpg)
 
 ## Equipo
 
