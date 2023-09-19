@@ -1,6 +1,6 @@
-# LINKS DE DESCARGAS
+# Links de descargas
 
-# CANAL DE YOUTUBE
+# Canal de YouTube
 
-# CURSOS GRATUITOS
+# Cursos gratuitos
 
