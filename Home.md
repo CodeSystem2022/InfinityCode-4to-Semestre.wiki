@@ -25,11 +25,11 @@ Profesor   `Ariel Betancud`         https://github.com/ArielBetancud22 <br>
 
 Estudiantes de la Tecnicatura Universitaria en Programación - UTN San Rafael 
 
-| Nombre y Apellido     | GitHub  |
-|:---------------------:| -------:|
-| `Sebastián García`    |    https://github.com/Juanisorato21   |
-| `Gabriela Manca`      |    https://github.com/gabbylinna      |
-| `Federico Sosa`       |    https://github.com/FedeSosa0021    |
+| Nombre y Apellido     | GitHub                                         |
+|:---------------------| :----------------------------------------------|
+| `Sebastián García`    | :octocat:  https://github.com/Juanisorato21 |
+| `Gabriela Manca`      | :octocat:  https://github.com/gabbylinna   |
+| `Federico Sosa`       | :octocat:  https://github.com/FedeSosa0021 |
 
 
 
