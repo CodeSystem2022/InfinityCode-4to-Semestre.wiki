@@ -1,6 +1,6 @@
-# Bienvenidos a nuestro espacio de trabajo
-
 ## InfinityCode
+
+Bienvenidos a nuestro espacio de trabajo
 
 ![InfinityCode](https://user-images.githubusercontent.com/103858769/267825593-445c956a-dbdf-4010-b801-0d7c42d90d97.jpg)
 
