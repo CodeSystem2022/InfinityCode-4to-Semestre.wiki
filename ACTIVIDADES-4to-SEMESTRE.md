@@ -41,17 +41,17 @@
 | 5 | 18 de septiembre | ...  |
 
 
-# Node.JS
+# Node.js
 <a href="https://nodejs.org/es" target="_blank"><img height="50" alt="nodejs" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></a>
 
 ## Lista de temas
 
 | **Clases** | **Fecha**  |  **Temática** |
 | :-------- | :------- | :-------------:|
-| 1 | 14 de agosto | Labora,,, |
-| 2 | 28 de agosto | .... |
-| 3 | de septiembre | ...  |
-| 4 | 11 de septiembre | ...  |
-| 5 | 18 de septiembre | ...  |
+| 1 | 16 de agosto | Instalaciones necesarias|
+| 2 | 23 de agosto | Hola Mundo // variables let y const , con ejecución en terminal|
+| 3 | 30 de agosto | Pruebas de ejecución // Función flecha con template String // setTimeOut  |
+| 4 | 6 de septiembre | Conceptos básicos // EventLoop  |
+| 5 | 13 de septiembre | Asincronía // archivo monohilo.js // setInterval iterado como un ciclo for // creación de error |
 
 
