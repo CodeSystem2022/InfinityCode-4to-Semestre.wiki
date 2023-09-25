@@ -19,11 +19,11 @@
 
 | **Clases** | **Fecha**  |  **Temática** |
 | :-------- | :------- | :-------------:|
-| 1 | 14 de agosto | Labora,,, |
-| 2 | 28 de agosto | .... |
-| 3 | de septiembre | ...  |
-| 4 | 11 de septiembre | ...  |
-| 5 | 18 de septiembre | ...  |
+| 1 | 14 de agosto | Laboratorio con Python // clase entidad Usuario //  Clase de UsuarioDAO //  menu_app_usuario |
+| 2 | 28 de agosto | Profundizando en Python con Sistemas Numéricos Parte 1|
+| 3 | 4 de septiembre | Profundizando con Sistemas Numéricos y String Parte 2 |
+| 4 | 11 de septiembre | Cuestionario sobre Diseño para programadores  |
+| 5 | 18 de septiembre | Profundizando en String // Método join para colecciones a cadenas // Método split cadena a lista  |
 
 
 # JavaScript
@@ -34,11 +34,11 @@
 
 | **Clases** | **Fecha**  |  **Temática** |
 | :-------- | :------- | :-------------:|
-| 1 | 14 de agosto | Labora,,, |
-| 2 | 28 de agosto | .... |
-| 3 | de septiembre | ...  |
-| 4 | 11 de septiembre | ...  |
-| 5 | 18 de septiembre | ...  |
+| 1 | 14 de agosto | E-commerce Básico Parte 1 |
+| 2 | 28 de agosto | E-commerce Básico Parte 2 |
+| 3 | 4 de septiembre | E-commerce Básico Parte 3 |
+| 4 | 11 de septiembre | E-commerce Básico Parte 4 |
+| 5 | 18 de septiembre | Proyecto con stack pern por Daniel Guerrero -> Parte 1|
 
 
 # Node.js
