@@ -11,6 +11,8 @@
 | 4 | 6 de septiembre | Spring Boot Parte 3|
 | 5 | 13 de septiembre | Spring Boot Parte 4 |
 | 6 | 20 de septiembre | Proyecto Tienda de Libros con SpringBoot y Swing  Parte 1|
+| 7 | 27 de septiembre | Proyecto Tienda de Libros con SpringBoot y Swing  Parte 2|
+
  
 # Python
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/> </a>
@@ -23,8 +25,9 @@
 | 2 | 28 de agosto | Profundizando en Python con Sistemas Numéricos Parte 1|
 | 3 | 4 de septiembre | Profundizando con Sistemas Numéricos y String Parte 2 |
 | 4 | 11 de septiembre | Cuestionario sobre Diseño para programadores  |
-| 5 | 18 de septiembre | Profundizando en String // Método join para colecciones a cadenas // Método split cadena a lista  |
-
+| 5 | 18 de septiembre | Profundizando en String Parte 1 // Método join para colecciones a cadenas // Método split cadena a lista  |
+| 6 | 25 de septiembre | Profundizando en String Parte 2 // Parámetro posicional de tipo String // Uso del método format() -> utilizamos place holder // Uso del método print() para dar formato en la salida  |
+| 7 | 2 de octubre | Proyecto en Python de Virginia Castellano  |
 
 # JavaScript
 </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/></a>
@@ -39,7 +42,8 @@
 | 3 | 4 de septiembre | E-commerce Básico Parte 3 |
 | 4 | 11 de septiembre | E-commerce Básico Parte 4 |
 | 5 | 18 de septiembre | Proyecto con stack pern por Daniel Guerrero -> Parte 1|
-
+| 6 | 25 de septiembre | Proyecto con stack pern por Daniel Guerrero -> Parte 2|
+| 7 | 2 de octubre | Proyecto con stack pern por Daniel Guerrero -> Parte 3|
 
 # Node.js
 <a href="https://nodejs.org/es" target="_blank"><img height="50" alt="nodejs" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></a>
@@ -54,5 +58,6 @@
 | 4 | 6 de septiembre | Conceptos básicos // EventLoop  |
 | 5 | 13 de septiembre | Asincronía // archivo monohilo.js // setInterval iterado como un ciclo for // creación de error |
 | 6 | 20 de septiembre | Variables de entorno |
+| 7 | 27 de septiembre | Herramientas de desarrollo y producción |
 
 
