@@ -22,15 +22,19 @@
 
 ## Lista de temas
 
-| **Clases** | **Fecha**  |  **Temática** |
-| :-------- | :------- | :-------------|
-| 1 | 14 de agosto | Laboratorio con Python // clase entidad Usuario //  Clase de UsuarioDAO //  menu_app_usuario |
-| 2 | 28 de agosto | Profundizando en Python con Sistemas Numéricos Parte 1|
-| 3 | 4 de septiembre | Profundizando con Sistemas Numéricos y String Parte 2 |
-| 4 | 11 de septiembre | Cuestionario sobre Diseño para programadores  |
-| 5 | 18 de septiembre | Profundizando en String Parte 1 // Método join para colecciones a cadenas // Método split cadena a lista  |
-| 6 | 25 de septiembre | Profundizando en String Parte 2 // Parámetro posicional de tipo String // Uso del método format() -> utilizamos place holder // Uso del método print() para dar formato en la salida  |
-| 7 | 2 de octubre | Proyecto en Python de Virginia Castellano  |
+| **Semana**| **Clases** | **Fecha**  |  **Temática** |
+| :-------- | :-------- | :------- | :-------------|
+| Semana 1 | 1 | 14 de agosto | Laboratorio con Python // clase entidad Usuario //  Clase de UsuarioDAO //  menu_app_usuario |
+| Semana 2 | - | 21 de agosto |  Sin clases |
+| Semana 3 | 2 | 28 de agosto | Profundizando en Python con Sistemas Numéricos Parte 1|
+| Semana 4 | 3 | 4 de septiembre | Profundizando con Sistemas Numéricos y String Parte 2 |
+| Semana 5 | 4 | 11 de septiembre | Cuestionario sobre Diseño para programadores  |
+| Semana 6 | 5 | 18 de septiembre | Profundizando en String Parte 1 //Método join para colecciones a cadenas // Método split cadena a lista |
+| Semana 7 | 6 | 25 de septiembre | Profundizando en String Parte 2 // Parámetro posicional de tipo String // Uso del método format() -> utilizamos place holder // Uso del método print() para dar formato en la salida  |
+| Semana 8 | 7 | 2 de octubre | Proyecto en Python de Virginia Castellano  |
+| Semana 9 | 8 | 9 de octubre | Python en entorno profesional - Parte 1 |
+| Semana 10 | - | 16 de octubre | Sin clases |
+| Semana 11 | 9 | 23 de octubre | Python en entorno profesional - Parte 2 |
 
 # JavaScript
 </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/></a>
