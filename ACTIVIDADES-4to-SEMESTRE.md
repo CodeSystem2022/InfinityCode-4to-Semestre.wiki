@@ -4,7 +4,7 @@
 ## Lista de temas
 
 | **Semana**| **Clases** | **Fecha**  |  **Temática** |
-| :--------| :-------- | :------- | :-------------:|
+| :--------| :-------- | :------- | :-------------|
 | Semana 1 | 1 | 16 de agosto | Aplicación sistema de estudiantes Parte 3 |
 | Semana 2 | 2 | 23 de agosto | Spring Boot Parte 1 |
 | Semana 3 | 3 | 30 de agosto | Spring Boot Parte 2 |
@@ -23,7 +23,7 @@
 ## Lista de temas
 
 | **Clases** | **Fecha**  |  **Temática** |
-| :-------- | :------- | :-------------:|
+| :-------- | :------- | :-------------|
 | 1 | 14 de agosto | Laboratorio con Python // clase entidad Usuario //  Clase de UsuarioDAO //  menu_app_usuario |
 | 2 | 28 de agosto | Profundizando en Python con Sistemas Numéricos Parte 1|
 | 3 | 4 de septiembre | Profundizando con Sistemas Numéricos y String Parte 2 |
@@ -39,7 +39,7 @@
 ## Lista de temas
 
 | **Clases** | **Fecha**  |  **Temática** |
-| :-------- | :------- | :-------------:|
+| :-------- | :------- | :-------------|
 | 1 | 14 de agosto | E-commerce Básico Parte 1 |
 | 2 | 28 de agosto | E-commerce Básico Parte 2 |
 | 3 | 4 de septiembre | E-commerce Básico Parte 3 |
@@ -53,14 +53,18 @@
 
 ## Lista de temas
 
-| **Clases** | **Fecha**  |  **Temática** |
-| :-------- | :------- | :-------------:|
-| 1 | 16 de agosto | Instalaciones necesarias|
-| 2 | 23 de agosto | Hola Mundo // variables let y const , con ejecución en terminal|
-| 3 | 30 de agosto | Pruebas de ejecución // Función flecha con template String // setTimeOut  |
-| 4 | 6 de septiembre | Conceptos básicos // EventLoop  |
-| 5 | 13 de septiembre | Asincronía // archivo monohilo.js // setInterval iterado como un ciclo for // creación de error |
-| 6 | 20 de septiembre | Variables de entorno |
-| 7 | 27 de septiembre | Herramientas de desarrollo y producción |
+| **Semana**| **Clases** | **Fecha**  |  **Temática** |
+| :--------:| :-------- | :------- | :-------------|
+| Semana 1| 1 | 16 de agosto | Instalaciones necesarias|
+| Semana 2| 2 | 23 de agosto | Hola Mundo // variables let y const , con ejecución en terminal|
+| Semana 3| 3 | 30 de agosto | Pruebas de ejecución // Función flecha con template String // setTimeOut  |
+| Semana 4| 4 | 6 de septiembre | Conceptos básicos // EventLoop  |
+| Semana 5| 5 | 13 de septiembre | Asincronía // archivo monohilo.js // setInterval iterado como un ciclo for // creación de error |
+| Semana 6| 6 | 20 de septiembre | Variables de entorno |
+| Semana 7| 7 | 27 de septiembre | Herramientas de desarrollo y producción |
+| Semana 8| 8 | 4 de octubre | Callbacks -> Cómo gestionar algo asíncrono |
+| Semana 9| 9 | 11 de octubre | Callback Hell -> factorizar o sufrir|
+| Semana 10| 10 | 18 de octubre | Promises -> resolve reject |
+
 
 
