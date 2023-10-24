@@ -42,15 +42,19 @@
 
 ## Lista de temas
 
-| **Clases** | **Fecha**  |  **Temática** |
-| :-------- | :------- | :-------------|
-| 1 | 14 de agosto | E-commerce Básico Parte 1 |
-| 2 | 28 de agosto | E-commerce Básico Parte 2 |
-| 3 | 4 de septiembre | E-commerce Básico Parte 3 |
-| 4 | 11 de septiembre | E-commerce Básico Parte 4 |
-| 5 | 18 de septiembre | Proyecto con stack pern por Daniel Guerrero -> Parte 1|
-| 6 | 25 de septiembre | Proyecto con stack pern por Daniel Guerrero -> Parte 2|
-| 7 | 2 de octubre | Proyecto con stack pern por Daniel Guerrero -> Parte 3|
+| **Semana**| **Clases** | **Fecha**  |  **Temática** |
+| :-------- | :-------- | :------- | :-------------|
+| Semana 1  | 1 | 14 de agosto | E-commerce Básico Parte 1 |
+| Semana 2 | - | 21 de agosto |  Sin clases |
+| Semana 3 | 2 | 28 de agosto | E-commerce Básico Parte 2 |
+| Semana 4 | 3 | 4 de septiembre | E-commerce Básico Parte 3 |
+| Semana 5 | 4 | 11 de septiembre | E-commerce Básico Parte 4 |
+| Semana 6 | 5 | 18 de septiembre | Proyecto con stack PERN por Daniel Guerrero -> Parte 1|
+| Semana 7 | 6 | 25 de septiembre | Proyecto con stack PERN por Daniel Guerrero -> Parte 2|
+| Semana 8 | 7 | 2 de octubre | Proyecto con stack PERN por Daniel Guerrero -> Parte 3|
+| Semana 9 | 8 | 9 de octubre | Proyecto con stack PERN por Daniel Guerrero -> Parte 4 |
+| Semana 10 | - | 16 de octubre | Sin clases |
+| Semana 11 | 9 | 23 de octubre | Proyecto con stack PERN por Daniel Guerrero -> Parte 5 |
 
 # Node.js
 <a href="https://nodejs.org/es" target="_blank"><img height="50" alt="nodejs" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></a>
