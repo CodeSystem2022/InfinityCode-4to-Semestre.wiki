@@ -3,15 +3,18 @@
 
 ## Lista de temas
 
-| **Clases** | **Fecha**  |  **Temática** |
-| :-------- | :------- | :-------------:|
-| 1 | 16 de agosto | Aplicación sistema de estudiantes Parte 3 |
-| 2 | 23 de agosto | Spring Boot Parte 1 |
-| 3 | 30 de agosto | Spring Boot Parte 2 |
-| 4 | 6 de septiembre | Spring Boot Parte 3|
-| 5 | 13 de septiembre | Spring Boot Parte 4 |
-| 6 | 20 de septiembre | Proyecto Tienda de Libros con SpringBoot y Swing  Parte 1|
-| 7 | 27 de septiembre | Proyecto Tienda de Libros con SpringBoot y Swing  Parte 2|
+| **Semana**| **Clases** | **Fecha**  |  **Temática** |
+| :--------| :-------- | :------- | :-------------:|
+| Semana 1 | 1 | 16 de agosto | Aplicación sistema de estudiantes Parte 3 |
+| Semana 2 | 2 | 23 de agosto | Spring Boot Parte 1 |
+| Semana 3 | 3 | 30 de agosto | Spring Boot Parte 2 |
+| Semana 4 | 4 | 6 de septiembre | Spring Boot Parte 3|
+| Semana 5 | 5 | 13 de septiembre | Spring Boot Parte 4 |
+| Semana 6 | 6 | 20 de septiembre | Proyecto Tienda de Libros con SpringBoot y Swing  Parte 1|
+| Semana 7 | 7 | 27 de septiembre | Proyecto Tienda de Libros con SpringBoot y Swing  Parte 2|
+| Semana 8 | 8 | 4 de octubre | Proyecto Tienda de Libros con SpringBoot y Swing  Parte 3|
+| Semana 9 | 9 | 11 de octubre | Proyecto Tienda de Libros con SpringBoot y Swing  Parte 4|
+| Semana 10 | 10 | 18 de octubre | Proyecto Tienda de Libros con SpringBoot y Swing  Parte 5|
 
  
 # Python
