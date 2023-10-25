@@ -27,7 +27,7 @@ Estudiantes de la Tecnicatura Universitaria en Programación - UTN San Rafael
 
 | Nombre y Apellido     | GitHub                                         |
 |:---------------------| :----------------------------------------------|
-| `Sebastián García`    | :octocat:  https://github.com/Juanisorato21 |
+| `Sebastián García`    | :octocat:  https://github.com/seba0021 |
 | `Gabriela Manca`      | :octocat:  https://github.com/gabbylinna   |
 | `Federico Sosa`       | :octocat:  https://github.com/FedeSosa0021 |
 
