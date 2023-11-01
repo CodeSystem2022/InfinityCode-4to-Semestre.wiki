@@ -37,7 +37,7 @@
 | Semana 9 | 8 | 09 de octubre | Python en entorno profesional - Parte 1 |
 | Semana 10 | - | 16 de octubre | Sin clases |
 | Semana 11 | 9 | 23 de octubre | Python en entorno profesional - Parte 2 |
-| Semana 11 | 10 | 30 de octubre | Python en entorno profesional - Parte 3 |
+| Semana 12 | 10 | 30 de octubre | Python en entorno profesional - Parte 3 |
 
 
 # JavaScript
@@ -59,7 +59,7 @@
 | Semana 9 | 8 | 09 de octubre | Proyecto con stack PERN por Daniel Guerrero -> Parte 4 |
 | Semana 10 | - | 16 de octubre | Sin clases |
 | Semana 11 | 9 | 23 de octubre | Proyecto con stack PERN por Daniel Guerrero -> Parte 5 |
-| Semana 11 | 9 | 30 de octubre | Proyecto con Firebase-react by Tamara Paccini y Osman Herrera -> Parte 1 |
+| Semana 12 | 10 | 30 de octubre | Proyecto con Firebase-react by Tamara Paccini y Osman Herrera -> Parte 1 |
 
 
 # Node.js
